@@ -1,0 +1,13 @@
+{
+  "updates": [
+    {
+      "id": "welcome",
+      "title": "Welcome to KLAZY",
+      "text": "Pick a game from the list on the left and press Play.\n\nTo use TikTok gifts, connect TikFinity in the bottom corner, then open a game and choose what each gift does.",
+      "picture": "covers/welcome.jpg",
+      "game": "",
+      "date": "2026-12-31"
+    }
+  ],
+  "games": []
+}
