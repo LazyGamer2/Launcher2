@@ -9,7 +9,216 @@
       "date": "2026-12-31"
     }
   ],
-  "games": [],
+  "games": [
+    {
+      "id": "pull-the-thread",
+      "title": "Pull the Thread",
+      "about": "The whole world is knitted from one piece of yarn. Pull it apart, stand on your ball and roll over cities. Gifts pull the yarn for you or knit it back.",
+      "cover": "covers/010793d65520deac.jpg",
+      "enabled": true,
+      "width": 1280,
+      "height": 720,
+      "actions": [
+        {
+          "id": "pull-500k",
+          "label": "PULL 500K",
+          "detail": "Unravels 500,000 meters",
+          "key": "",
+          "gift": "Rose"
+        },
+        {
+          "id": "knit-back-500k",
+          "label": "KNIT BACK 500K",
+          "detail": "Knits 500,000 meters back",
+          "key": "",
+          "gift": "GG"
+        },
+        {
+          "id": "pull-5m",
+          "label": "PULL 5M",
+          "detail": "Unravels 5 million meters",
+          "key": "",
+          "gift": "Rosa"
+        },
+        {
+          "id": "knit-back-5m",
+          "label": "KNIT BACK 5M",
+          "detail": "Knits 5 million meters back",
+          "key": "",
+          "gift": "Friendship Necklace"
+        },
+        {
+          "id": "tangle-10s",
+          "label": "TANGLE 10S",
+          "detail": "Your hands get stuck for 10 seconds",
+          "key": "",
+          "gift": "Doughnut"
+        },
+        {
+          "id": "pull-50m",
+          "label": "PULL 50M",
+          "detail": "Unravels 50 million meters",
+          "key": "",
+          "gift": "Cap"
+        },
+        {
+          "id": "knit-back-50m",
+          "label": "KNIT BACK 50M",
+          "detail": "Knits 50 million meters back",
+          "key": "",
+          "gift": "Paper Crane"
+        },
+        {
+          "id": "super-hands-30s",
+          "label": "SUPER HANDS 30S",
+          "detail": "Golden hands that pull faster",
+          "key": "",
+          "gift": "Sunglasses"
+        },
+        {
+          "id": "cat-attack-10s",
+          "label": "CAT ATTACK 10S",
+          "detail": "A giant cat bats your ball around",
+          "key": "",
+          "gift": "Corgi"
+        },
+        {
+          "id": "save",
+          "label": "SAVE",
+          "detail": "Remembers this moment and stops a reset",
+          "key": "",
+          "gift": "Money Gun"
+        },
+        {
+          "id": "tool-wheel",
+          "label": "TOOL WHEEL",
+          "detail": "Spins the wheel for a new tool",
+          "key": "",
+          "gift": "Swan"
+        },
+        {
+          "id": "reset-in-60s",
+          "label": "RESET IN 60S",
+          "detail": "Back to the last save unless someone sends SAVE",
+          "key": "",
+          "gift": "Galaxy"
+        },
+        {
+          "id": "pull-1m",
+          "label": "PULL 1M",
+          "detail": "Unravels 1 million meters",
+          "key": "",
+          "gift": "Follow"
+        },
+        {
+          "id": "pull-2m",
+          "label": "PULL 2M",
+          "detail": "Unravels 2 million meters",
+          "key": "",
+          "gift": "1000 likes"
+        },
+        {
+          "id": "pull-25m",
+          "label": "PULL 25M",
+          "detail": "Unravels 25 million meters",
+          "key": "",
+          "gift": ""
+        },
+        {
+          "id": "pull-100m",
+          "label": "PULL 100M",
+          "detail": "Unravels 100 million meters",
+          "key": "",
+          "gift": ""
+        },
+        {
+          "id": "knit-back-1m",
+          "label": "KNIT BACK 1M",
+          "detail": "Knits 1 million meters back",
+          "key": "",
+          "gift": ""
+        },
+        {
+          "id": "knit-back-25m",
+          "label": "KNIT BACK 25M",
+          "detail": "Knits 25 million meters back",
+          "key": "",
+          "gift": ""
+        },
+        {
+          "id": "knit-back-100m",
+          "label": "KNIT BACK 100M",
+          "detail": "Knits 100 million meters back",
+          "key": "",
+          "gift": ""
+        },
+        {
+          "id": "cut-the-yarn-in-half",
+          "label": "CUT THE YARN IN HALF",
+          "detail": "Half of the yarn that is left is gone",
+          "key": "",
+          "gift": ""
+        },
+        {
+          "id": "double-the-yarn",
+          "label": "DOUBLE THE YARN",
+          "detail": "Twice as much yarn left, up to 1 billion",
+          "key": "",
+          "gift": ""
+        },
+        {
+          "id": "give-1-button",
+          "label": "GIVE 1 BUTTON",
+          "detail": "A button to spend on upgrades",
+          "key": "",
+          "gift": ""
+        },
+        {
+          "id": "take-1-button",
+          "label": "TAKE 1 BUTTON",
+          "detail": "Takes a button you have not spent",
+          "key": "",
+          "gift": ""
+        },
+        {
+          "id": "mystery-power",
+          "label": "MYSTERY POWER",
+          "detail": "A random power until the next place",
+          "key": "",
+          "gift": ""
+        },
+        {
+          "id": "power-vote",
+          "label": "POWER VOTE",
+          "detail": "Chat types 1 to 4 to pick a power",
+          "key": "",
+          "gift": ""
+        },
+        {
+          "id": "tool-for-60s",
+          "label": "TOOL FOR 60S",
+          "detail": "A random tool for a minute",
+          "key": "",
+          "gift": ""
+        },
+        {
+          "id": "untangle",
+          "label": "UNTANGLE",
+          "detail": "Ends a tangle or a cat attack",
+          "key": "",
+          "gift": ""
+        },
+        {
+          "id": "reset",
+          "label": "RESET",
+          "detail": "Back to the last save right away",
+          "key": "",
+          "gift": ""
+        }
+      ],
+      "version": "f9c8e7ab"
+    }
+  ],
   "app": {
     "version": 1798716173
   }
