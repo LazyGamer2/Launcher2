@@ -17,5 +17,47 @@
       "date": "2026-12-31"
     }
   ],
-  "games": []
+  "games": [
+    {
+      "actions": [
+        {
+          "id": "up5",
+          "label": "Up 5 floors",
+          "detail": "Lifts the climber five floors",
+          "gift": "Hand Hearts"
+        },
+        {
+          "id": "down1",
+          "label": "Down 1 floor",
+          "detail": "Drops the climber one floor",
+          "gift": "Finger Heart"
+        },
+        {
+          "id": "down5",
+          "label": "Down 5 floors",
+          "detail": "Drops the climber five floors",
+          "gift": "Cap"
+        },
+        {
+          "id": "wind",
+          "label": "Wind",
+          "detail": "Pushes the climber around for 8 seconds",
+          "gift": "Doughnut"
+        },
+        {
+          "id": "reset",
+          "label": "Back to the bottom",
+          "detail": "Starts the climb again"
+        }
+      ],
+      "id": "lantern-climb",
+      "title": "Lantern Climb",
+      "about": "Climb 50 floors to light the lantern. Gifts lift you up, knock you down or turn on the wind.",
+      "version": "3540309b",
+      "enabled": true,
+      "width": 1000,
+      "height": 700,
+      "cover": "covers/lantern-climb.jpg"
+    }
+  ]
 }

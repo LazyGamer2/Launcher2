@@ -1,0 +1,69 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>Lantern Climb</title>
+<style>html,body{margin:0;height:100%;background:#1c2430;overflow:hidden}canvas{display:block;width:100vw;height:100vh}</style>
+<canvas id="c"></canvas>
+<script>
+// Move with the arrow keys or A and D, jump with Space. Gifts arrive in the "message" listener below.
+const c = document.getElementById('c'), x = c.getContext('2d');
+const FLOORS = 50, GAP = 110, W = 1000;
+let H = 700, scale = 1, cam = 0, wind = 0, windUntil = 0, note = '', noteUntil = 0, won = false;
+const p = { x: 500, y: 0, vx: 0, vy: 0, ground: true };
+const ledge = (n) => n === 0 ? [0, W] : [140 + ((n * 277) % 560), n % 5 === 0 ? 260 : 170]; // start, width
+const floorOf = () => Math.max(0, Math.min(FLOORS, Math.floor((p.y + 2) / GAP)));
+const keys = {};
+addEventListener('keydown', (e) => { keys[e.code] = true; if (['Space', 'ArrowUp', 'KeyW'].includes(e.code)) { e.preventDefault(); if (won) go(0); else if (p.ground) { p.vy = 760; p.ground = false; } } });
+addEventListener('keyup', (e) => { keys[e.code] = false; });
+function resize() { c.width = innerWidth * devicePixelRatio; c.height = innerHeight * devicePixelRatio; scale = c.width / W; H = c.height / scale; }
+addEventListener('resize', resize); resize();
+
+function go(n) {
+  n = Math.max(0, Math.min(FLOORS, n)); const [s, w] = ledge(n);
+  p.x = n ? s + w / 2 : 500; p.y = n * GAP; p.vx = p.vy = 0; p.ground = true; won = n === FLOORS;
+}
+function say(t) { note = t; noteUntil = performance.now() + 2600; }
+
+addEventListener('message', (e) => {
+  const m = e.data;
+  if (!m || m.type !== 'live-action') return;
+  const moves = { up1: 1, up5: 5, down1: -1, down5: -5 };
+  if (moves[m.action]) { const by = moves[m.action] * m.count; go(floorOf() + by); say(`${m.user}: ${by > 0 ? 'up' : 'down'} ${Math.abs(by)}`); }
+  if (m.action === 'wind') { windUntil = Math.max(performance.now(), windUntil) + 8000 * m.count; say(`${m.user} called the wind`); }
+  if (m.action === 'reset') { go(0); say(`${m.user} sent you to the bottom`); }
+});
+
+let last = performance.now();
+function frame(t) {
+  const dt = Math.min(.033, (t - last) / 1000); last = t;
+  wind = t < windUntil ? Math.sin(t / 700) * 900 : 0;
+  if (!won) {
+    const dir = (keys.ArrowRight || keys.KeyD ? 1 : 0) - (keys.ArrowLeft || keys.KeyA ? 1 : 0);
+    p.vx += (dir * 380 - p.vx) * Math.min(1, dt * 12) + wind * dt;
+    p.x = Math.max(16, Math.min(W - 16, p.x + p.vx * dt));
+    const before = p.y; p.vy -= 1900 * dt; p.y += p.vy * dt; p.ground = false;
+    if (p.vy <= 0) for (let n = Math.floor(before / GAP + .001); n >= 0 && n * GAP >= p.y; n--) {
+      const [s, w] = ledge(n);
+      if (n <= FLOORS && p.x > s - 12 && p.x < s + w + 12) { p.y = n * GAP; p.vy = 0; p.ground = true; if (n === FLOORS) won = true; break; }
+    }
+    if (p.y < 0) { p.y = 0; p.vy = 0; p.ground = true; }
+  }
+  cam += (Math.max(0, p.y - H * .35) - cam) * Math.min(1, dt * 7);
+  x.setTransform(scale, 0, 0, scale, 0, 0);
+  const up = p.y / (FLOORS * GAP), Y = (y) => H - 80 - (y - cam);
+  x.fillStyle = `hsl(${215 - up * 175} ${26 + up * 12}% ${15 + up * 12}%)`; x.fillRect(0, 0, W, H);
+  for (let n = Math.max(0, Math.floor(cam / GAP) - 1); n <= FLOORS && Y(n * GAP) > -40; n++) {
+    const [s, w] = ledge(n), y = Y(n * GAP);
+    x.fillStyle = n % 5 ? '#5b6b7e' : '#8a97a5'; x.fillRect(s, y, w, n ? 14 : 100);
+    if (n) { x.fillStyle = '#93a1b0'; x.font = '600 17px system-ui'; x.fillText(n, s + w + 12, y + 14); }
+  }
+  const ly = Y(FLOORS * GAP) - 120, [ls, lw] = ledge(FLOORS);
+  x.fillStyle = won ? '#f3cf7a' : '#6f6448'; x.beginPath(); x.roundRect(ls + lw / 2 - 26, ly, 52, 66, 10); x.fill();
+  const py = Y(p.y);
+  x.fillStyle = '#e8c27a'; x.beginPath(); x.roundRect(p.x - 15, py - 44, 30, 44, 9); x.fill();
+  x.fillStyle = '#1c2430'; const look = Math.sign(Math.round(p.vx / 40)) * 3; x.fillRect(p.x - 7 + look, py - 33, 4, 7); x.fillRect(p.x + 4 + look, py - 33, 4, 7);
+  if (wind) { x.strokeStyle = '#ffffff30'; x.lineWidth = 2; for (let i = 0; i < 14; i++) { const wx = ((i * 173 + t * wind / 1400) % W + W) % W, wy = (i * 97) % H; x.beginPath(); x.moveTo(wx, wy); x.lineTo(wx + 60, wy); x.stroke(); } }
+  x.fillStyle = '#eef1f4'; x.font = '700 34px system-ui'; x.fillText(`Floor ${floorOf()} of ${FLOORS}`, 28, 50);
+  if (t < noteUntil) { x.font = '600 24px system-ui'; x.fillText(note, 28, 86); }
+  if (won) { x.textAlign = 'center'; x.font = '700 40px system-ui'; x.fillText('The lantern is lit. Press Space to climb again', W / 2, H - 26); x.textAlign = 'left'; }
+  requestAnimationFrame(frame);
+}
+requestAnimationFrame(frame);
+</script></html>
