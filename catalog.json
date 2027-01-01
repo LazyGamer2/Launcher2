@@ -257,9 +257,9 @@
           "gift": "Friendship Necklace"
         },
         {
-          "id": "lantern-out-15s",
-          "label": "LANTERN OUT 15S",
-          "detail": "Your lantern goes out for 15 seconds",
+          "id": "jail-15s",
+          "label": "JAIL 15S",
+          "detail": "Locked in a cage where you stand for 15 seconds. SAVE gets you out",
           "key": "",
           "gift": "Doughnut"
         },
@@ -294,7 +294,7 @@
         {
           "id": "save",
           "label": "SAVE",
-          "detail": "Breaks his cage. Without a cage, nobody can remove levels for 60 seconds",
+          "detail": "Breaks his cage or the jail. Without one, nobody can remove levels for 60 seconds",
           "key": "",
           "gift": "Money Gun"
         },
@@ -311,6 +311,48 @@
           "detail": "Locked in his cage for 30 seconds while the levels drop",
           "key": "",
           "gift": "Galaxy"
+        },
+        {
+          "id": "jail-5s",
+          "label": "JAIL 5S",
+          "detail": "Locked in a cage where you stand for 5 seconds. SAVE gets you out",
+          "key": "",
+          "gift": ""
+        },
+        {
+          "id": "jail-10s",
+          "label": "JAIL 10S",
+          "detail": "Locked in a cage where you stand for 10 seconds. SAVE gets you out",
+          "key": "",
+          "gift": ""
+        },
+        {
+          "id": "jail-20s",
+          "label": "JAIL 20S",
+          "detail": "Locked in a cage where you stand for 20 seconds. SAVE gets you out",
+          "key": "",
+          "gift": ""
+        },
+        {
+          "id": "jail-30s",
+          "label": "JAIL 30S",
+          "detail": "Locked in a cage where you stand for 30 seconds. SAVE gets you out",
+          "key": "",
+          "gift": ""
+        },
+        {
+          "id": "jail-45s",
+          "label": "JAIL 45S",
+          "detail": "Locked in a cage where you stand for 45 seconds. SAVE gets you out",
+          "key": "",
+          "gift": ""
+        },
+        {
+          "id": "jail-60s",
+          "label": "JAIL 60S",
+          "detail": "Locked in a cage where you stand for 60 seconds. SAVE gets you out",
+          "key": "",
+          "gift": ""
         },
         {
           "id": "wind-10s",
@@ -348,8 +390,7 @@
           "gift": ""
         }
       ],
-      "locked": true,
-      "version": "d8a1e877"
+      "version": "d2fc13e1"
     }
   ],
   "app": {
