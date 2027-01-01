@@ -506,8 +506,8 @@
           "group": "BIG MOMENTS"
         },
         {
-          "id": "he-grabs-you",
-          "label": "HE GRABS YOU",
+          "id": "he-grabs-you-reset",
+          "label": "HE GRABS YOU (reset) ",
           "detail": "He holds you until the time runs out. If nobody sends SAVE, you go back to level 1",
           "key": "",
           "gift": "Galaxy",
