@@ -24,199 +24,260 @@
           "label": "PULL 500K",
           "detail": "Unravels 500,000 meters",
           "key": "",
-          "gift": "Rose"
-        },
-        {
-          "id": "knit-back-500k",
-          "label": "KNIT BACK 500K",
-          "detail": "Knits 500,000 meters back",
-          "key": "",
-          "gift": "GG"
-        },
-        {
-          "id": "pull-5m",
-          "label": "PULL 5M",
-          "detail": "Unravels 5 million meters",
-          "key": "",
-          "gift": "Rosa"
-        },
-        {
-          "id": "knit-back-5m",
-          "label": "KNIT BACK 5M",
-          "detail": "Knits 5 million meters back",
-          "key": "",
-          "gift": "Friendship Necklace"
-        },
-        {
-          "id": "tangle-10s",
-          "label": "TANGLE 10S",
-          "detail": "Your hands get stuck for 10 seconds",
-          "key": "",
-          "gift": "Doughnut"
-        },
-        {
-          "id": "pull-50m",
-          "label": "PULL 50M",
-          "detail": "Unravels 50 million meters",
-          "key": "",
-          "gift": "Cap"
-        },
-        {
-          "id": "knit-back-50m",
-          "label": "KNIT BACK 50M",
-          "detail": "Knits 50 million meters back",
-          "key": "",
-          "gift": "Paper Crane"
-        },
-        {
-          "id": "super-hands-30s",
-          "label": "SUPER HANDS 30S",
-          "detail": "Golden hands that pull faster",
-          "key": "",
-          "gift": "Sunglasses"
-        },
-        {
-          "id": "cat-attack-10s",
-          "label": "CAT ATTACK 10S",
-          "detail": "A giant cat bats your ball around",
-          "key": "",
-          "gift": "Corgi"
-        },
-        {
-          "id": "save",
-          "label": "SAVE",
-          "detail": "Remembers this moment and stops a reset",
-          "key": "",
-          "gift": "Money Gun"
-        },
-        {
-          "id": "tool-wheel",
-          "label": "TOOL WHEEL",
-          "detail": "Spins the wheel for a new tool",
-          "key": "",
-          "gift": "Swan"
-        },
-        {
-          "id": "reset-in-60s",
-          "label": "RESET IN 60S",
-          "detail": "Back to the last save unless someone sends SAVE",
-          "key": "",
-          "gift": "Galaxy"
+          "gift": "Rose",
+          "group": "PULL THE YARN"
         },
         {
           "id": "pull-1m",
           "label": "PULL 1M",
           "detail": "Unravels 1 million meters",
           "key": "",
-          "gift": "Follow"
+          "gift": "Follow",
+          "group": "PULL THE YARN"
         },
         {
           "id": "pull-2m",
           "label": "PULL 2M",
           "detail": "Unravels 2 million meters",
           "key": "",
-          "gift": "1000 likes"
+          "gift": "1000 likes",
+          "group": "PULL THE YARN"
+        },
+        {
+          "id": "pull-5m",
+          "label": "PULL 5M",
+          "detail": "Unravels 5 million meters",
+          "key": "",
+          "gift": "Rosa",
+          "group": "PULL THE YARN"
         },
         {
           "id": "pull-25m",
           "label": "PULL 25M",
           "detail": "Unravels 25 million meters",
           "key": "",
-          "gift": ""
+          "gift": "",
+          "group": "PULL THE YARN"
+        },
+        {
+          "id": "pull-50m",
+          "label": "PULL 50M",
+          "detail": "Unravels 50 million meters",
+          "key": "",
+          "gift": "Cap",
+          "group": "PULL THE YARN"
         },
         {
           "id": "pull-100m",
           "label": "PULL 100M",
           "detail": "Unravels 100 million meters",
           "key": "",
-          "gift": ""
+          "gift": "",
+          "group": "PULL THE YARN"
         },
         {
-          "id": "knit-back-1m",
-          "label": "KNIT BACK 1M",
-          "detail": "Knits 1 million meters back",
+          "id": "pull-amount",
+          "label": "PULL (CUSTOM AMOUNT)",
+          "detail": "Unravels as many million meters as you choose",
           "key": "",
-          "gift": ""
-        },
-        {
-          "id": "knit-back-25m",
-          "label": "KNIT BACK 25M",
-          "detail": "Knits 25 million meters back",
-          "key": "",
-          "gift": ""
-        },
-        {
-          "id": "knit-back-100m",
-          "label": "KNIT BACK 100M",
-          "detail": "Knits 100 million meters back",
-          "key": "",
-          "gift": ""
+          "gift": "",
+          "group": "PULL THE YARN",
+          "amount": {
+            "id": "pull-{n}m",
+            "label": "PULL {n}M",
+            "unit": "Million meters",
+            "min": 1,
+            "max": 1000,
+            "start": 10
+          }
         },
         {
           "id": "cut-the-yarn-in-half",
           "label": "CUT THE YARN IN HALF",
           "detail": "Half of the yarn that is left is gone",
           "key": "",
-          "gift": ""
+          "gift": "",
+          "group": "PULL THE YARN"
+        },
+        {
+          "id": "knit-back-500k",
+          "label": "KNIT BACK 500K",
+          "detail": "Knits 500,000 meters back",
+          "key": "",
+          "gift": "GG",
+          "group": "KNIT IT BACK"
+        },
+        {
+          "id": "knit-back-1m",
+          "label": "KNIT BACK 1M",
+          "detail": "Knits 1 million meters back",
+          "key": "",
+          "gift": "",
+          "group": "KNIT IT BACK"
+        },
+        {
+          "id": "knit-back-5m",
+          "label": "KNIT BACK 5M",
+          "detail": "Knits 5 million meters back",
+          "key": "",
+          "gift": "Friendship Necklace",
+          "group": "KNIT IT BACK"
+        },
+        {
+          "id": "knit-back-25m",
+          "label": "KNIT BACK 25M",
+          "detail": "Knits 25 million meters back",
+          "key": "",
+          "gift": "",
+          "group": "KNIT IT BACK"
+        },
+        {
+          "id": "knit-back-50m",
+          "label": "KNIT BACK 50M",
+          "detail": "Knits 50 million meters back",
+          "key": "",
+          "gift": "Paper Crane",
+          "group": "KNIT IT BACK"
+        },
+        {
+          "id": "knit-back-100m",
+          "label": "KNIT BACK 100M",
+          "detail": "Knits 100 million meters back",
+          "key": "",
+          "gift": "",
+          "group": "KNIT IT BACK"
+        },
+        {
+          "id": "knit-back-amount",
+          "label": "KNIT BACK (CUSTOM AMOUNT)",
+          "detail": "Knits as many million meters back as you choose",
+          "key": "",
+          "gift": "",
+          "group": "KNIT IT BACK",
+          "amount": {
+            "id": "knit-back-{n}m",
+            "label": "KNIT BACK {n}M",
+            "unit": "Million meters",
+            "min": 1,
+            "max": 1000,
+            "start": 10
+          }
         },
         {
           "id": "double-the-yarn",
           "label": "DOUBLE THE YARN",
           "detail": "Twice as much yarn left, up to 1 billion",
           "key": "",
-          "gift": ""
+          "gift": "",
+          "group": "KNIT IT BACK"
         },
         {
-          "id": "give-1-button",
-          "label": "GIVE 1 BUTTON",
-          "detail": "A button to spend on upgrades",
+          "id": "super-hands-30s",
+          "label": "SUPER HANDS 30S",
+          "detail": "Golden hands that pull faster",
           "key": "",
-          "gift": ""
-        },
-        {
-          "id": "take-1-button",
-          "label": "TAKE 1 BUTTON",
-          "detail": "Takes a button you have not spent",
-          "key": "",
-          "gift": ""
-        },
-        {
-          "id": "mystery-power",
-          "label": "MYSTERY POWER",
-          "detail": "A random power until the next place",
-          "key": "",
-          "gift": ""
-        },
-        {
-          "id": "power-vote",
-          "label": "POWER VOTE",
-          "detail": "Chat types 1 to 4 to pick a power",
-          "key": "",
-          "gift": ""
+          "gift": "Sunglasses",
+          "group": "HELP YOU"
         },
         {
           "id": "tool-for-60s",
           "label": "TOOL FOR 60S",
           "detail": "A random tool for a minute",
           "key": "",
-          "gift": ""
+          "gift": "",
+          "group": "HELP YOU"
+        },
+        {
+          "id": "mystery-power",
+          "label": "MYSTERY POWER",
+          "detail": "A random power until the next place",
+          "key": "",
+          "gift": "",
+          "group": "HELP YOU"
+        },
+        {
+          "id": "give-1-button",
+          "label": "GIVE 1 BUTTON",
+          "detail": "A button to spend on upgrades",
+          "key": "",
+          "gift": "",
+          "group": "HELP YOU"
         },
         {
           "id": "untangle",
           "label": "UNTANGLE",
           "detail": "Ends a tangle or a cat attack",
           "key": "",
-          "gift": ""
+          "gift": "",
+          "group": "HELP YOU"
+        },
+        {
+          "id": "save",
+          "label": "SAVE",
+          "detail": "Remembers this moment and stops a reset",
+          "key": "",
+          "gift": "Money Gun",
+          "group": "HELP YOU"
+        },
+        {
+          "id": "tangle-10s",
+          "label": "TANGLE 10S",
+          "detail": "Your hands get stuck for 10 seconds",
+          "key": "",
+          "gift": "Doughnut",
+          "group": "MESS WITH YOU"
+        },
+        {
+          "id": "cat-attack-10s",
+          "label": "CAT ATTACK 10S",
+          "detail": "A giant cat bats your ball around",
+          "key": "",
+          "gift": "Corgi",
+          "group": "MESS WITH YOU"
+        },
+        {
+          "id": "take-1-button",
+          "label": "TAKE 1 BUTTON",
+          "detail": "Takes a button you have not spent",
+          "key": "",
+          "gift": "",
+          "group": "MESS WITH YOU"
+        },
+        {
+          "id": "tool-wheel",
+          "label": "TOOL WHEEL",
+          "detail": "Spins the wheel for a new tool",
+          "key": "",
+          "gift": "Swan",
+          "group": "BIG MOMENTS"
+        },
+        {
+          "id": "power-vote",
+          "label": "POWER VOTE",
+          "detail": "Chat types 1 to 4 to pick a power",
+          "key": "",
+          "gift": "",
+          "group": "BIG MOMENTS"
+        },
+        {
+          "id": "reset-in-60s",
+          "label": "RESET IN 60S",
+          "detail": "Back to the last save unless someone sends SAVE",
+          "key": "",
+          "gift": "Galaxy",
+          "group": "BIG MOMENTS"
         },
         {
           "id": "reset",
           "label": "RESET",
           "detail": "Back to the last save right away",
           "key": "",
-          "gift": ""
+          "gift": "",
+          "group": "BIG MOMENTS"
         }
       ],
       "locked": true,
+      "list": 2,
       "version": "5a746aeb"
     },
     {
@@ -229,168 +290,240 @@
       "height": 720,
       "actions": [
         {
-          "id": "shove",
-          "label": "SHOVE",
-          "detail": "His long arm shoves you",
+          "id": "add-1-level",
+          "label": "ADD 1 LEVEL",
+          "detail": "Moves you ahead 1 level",
           "key": "",
-          "gift": "Rose"
-        },
-        {
-          "id": "steady-10s",
-          "label": "STEADY 10S",
-          "detail": "Nothing can knock you over for 10 seconds",
-          "key": "",
-          "gift": "GG"
+          "gift": "Friendship Necklace",
+          "group": "LEVELS"
         },
         {
           "id": "remove-1-level",
           "label": "REMOVE 1 LEVEL",
           "detail": "Sends you back 1 level, even below zero",
           "key": "",
-          "gift": "Rosa"
-        },
-        {
-          "id": "add-1-level",
-          "label": "ADD 1 LEVEL",
-          "detail": "Moves you ahead 1 level",
-          "key": "",
-          "gift": "Friendship Necklace"
-        },
-        {
-          "id": "jail-15s",
-          "label": "JAIL 15S",
-          "detail": "Locked in a cage where you stand for 15 seconds. SAVE gets you out",
-          "key": "",
-          "gift": "Doughnut"
-        },
-        {
-          "id": "remove-5-levels",
-          "label": "REMOVE 5 LEVELS",
-          "detail": "Sends you back 5 levels, even below zero",
-          "key": "",
-          "gift": "Cap"
+          "gift": "Rosa",
+          "group": "LEVELS"
         },
         {
           "id": "add-5-levels",
           "label": "ADD 5 LEVELS",
           "detail": "Moves you ahead 5 levels",
           "key": "",
-          "gift": "Paper Crane"
+          "gift": "Paper Crane",
+          "group": "LEVELS"
         },
         {
-          "id": "crows-10s",
-          "label": "CROWS 10S",
-          "detail": "Crows fly around your face for 10 seconds",
+          "id": "remove-5-levels",
+          "label": "REMOVE 5 LEVELS",
+          "detail": "Sends you back 5 levels, even below zero",
           "key": "",
-          "gift": "Sunglasses"
+          "gift": "Cap",
+          "group": "LEVELS"
+        },
+        {
+          "id": "add-levels",
+          "label": "ADD (CUSTOM AMOUNT)",
+          "detail": "Moves you ahead as many levels as you choose",
+          "key": "",
+          "gift": "",
+          "group": "LEVELS",
+          "amount": {
+            "id": "add-{n}-levels",
+            "label": "ADD {n} LEVELS",
+            "unit": "Levels",
+            "min": 1,
+            "max": 50,
+            "start": 10
+          }
+        },
+        {
+          "id": "remove-levels",
+          "label": "REMOVE (CUSTOM AMOUNT)",
+          "detail": "Sends you back as many levels as you choose",
+          "key": "",
+          "gift": "",
+          "group": "LEVELS",
+          "amount": {
+            "id": "remove-{n}-levels",
+            "label": "REMOVE {n} LEVELS",
+            "unit": "Levels",
+            "min": 1,
+            "max": 1000,
+            "start": 10
+          }
+        },
+        {
+          "id": "steady",
+          "label": "STEADY",
+          "detail": "Nothing can knock you over",
+          "key": "",
+          "gift": "GG",
+          "group": "HELP YOU",
+          "amount": {
+            "id": "steady-{n}s",
+            "label": "STEADY {n}S",
+            "unit": "Seconds",
+            "min": 1,
+            "max": 600,
+            "start": 10
+          }
+        },
+        {
+          "id": "save",
+          "label": "SAVE",
+          "detail": "Makes him let go, and opens the jail. Without either, nobody can remove levels for 60 seconds",
+          "key": "",
+          "gift": "Money Gun",
+          "group": "HELP YOU"
+        },
+        {
+          "id": "shove",
+          "label": "SHOVE",
+          "detail": "His long arm shoves you",
+          "key": "",
+          "gift": "Rose",
+          "group": "MESS WITH YOU"
+        },
+        {
+          "id": "shoves-on-off",
+          "label": "SHOVES ON / OFF",
+          "detail": "Turns all shoves off. The next one turns them back on",
+          "key": "",
+          "gift": "Hand Hearts",
+          "group": "MESS WITH YOU"
+        },
+        {
+          "id": "jail",
+          "label": "JAIL",
+          "detail": "Locked in a cage where you stand. SAVE gets you out",
+          "key": "",
+          "gift": "Doughnut",
+          "group": "MESS WITH YOU",
+          "amount": {
+            "id": "jail-{n}s",
+            "label": "JAIL {n}S",
+            "unit": "Seconds",
+            "min": 1,
+            "max": 600,
+            "start": 15
+          }
+        },
+        {
+          "id": "crows",
+          "label": "CROWS",
+          "detail": "Crows fly around your face",
+          "key": "",
+          "gift": "Sunglasses",
+          "group": "MESS WITH YOU",
+          "amount": {
+            "id": "crows-{n}s",
+            "label": "CROWS {n}S",
+            "unit": "Seconds",
+            "min": 1,
+            "max": 600,
+            "start": 10
+          }
+        },
+        {
+          "id": "wind",
+          "label": "WIND",
+          "detail": "Strong wind pushes you around",
+          "key": "",
+          "gift": "",
+          "group": "MESS WITH YOU",
+          "amount": {
+            "id": "wind-{n}s",
+            "label": "WIND {n}S",
+            "unit": "Seconds",
+            "min": 1,
+            "max": 600,
+            "start": 10
+          }
+        },
+        {
+          "id": "wrong-way",
+          "label": "WRONG WAY",
+          "detail": "Your walking keys are swapped",
+          "key": "",
+          "gift": "",
+          "group": "MESS WITH YOU",
+          "amount": {
+            "id": "wrong-way-{n}s",
+            "label": "WRONG WAY {n}S",
+            "unit": "Seconds",
+            "min": 1,
+            "max": 600,
+            "start": 10
+          }
+        },
+        {
+          "id": "lantern-out",
+          "label": "LANTERN OUT",
+          "detail": "Your lantern goes out",
+          "key": "",
+          "gift": "",
+          "group": "MESS WITH YOU",
+          "amount": {
+            "id": "lantern-out-{n}s",
+            "label": "LANTERN OUT {n}S",
+            "unit": "Seconds",
+            "min": 1,
+            "max": 600,
+            "start": 15
+          }
+        },
+        {
+          "id": "two-of-him",
+          "label": "TWO OF HIM",
+          "detail": "A second Mr. Hush walks on your other side",
+          "key": "",
+          "gift": "",
+          "group": "MESS WITH YOU",
+          "amount": {
+            "id": "two-of-him-{n}s",
+            "label": "TWO OF HIM {n}S",
+            "unit": "Seconds",
+            "min": 1,
+            "max": 600,
+            "start": 30
+          }
+        },
+        {
+          "id": "spin-the-wheel",
+          "label": "SPIN THE WHEEL",
+          "detail": "Sends you up or down, up to 100 levels. New random numbers every spin",
+          "key": "",
+          "gift": "Swan",
+          "group": "BIG MOMENTS"
         },
         {
           "id": "fake-jump-scare",
           "label": "FAKE JUMP SCARE",
           "detail": "His face, right now",
           "key": "",
-          "gift": "Corgi"
-        },
-        {
-          "id": "save",
-          "label": "SAVE",
-          "detail": "Breaks his cage or the jail. Without one, nobody can remove levels for 60 seconds",
-          "key": "",
-          "gift": "Money Gun"
-        },
-        {
-          "id": "spin-the-wheel",
-          "label": "SPIN THE WHEEL",
-          "detail": "Ten prizes, some good and some bad",
-          "key": "",
-          "gift": "Swan"
+          "gift": "Corgi",
+          "group": "BIG MOMENTS"
         },
         {
           "id": "he-grabs-you",
           "label": "HE GRABS YOU",
-          "detail": "Locked in his cage for 30 seconds while the levels drop",
+          "detail": "He holds you until the time runs out. If nobody sends SAVE, you go back to level 1",
           "key": "",
-          "gift": "Galaxy"
-        },
-        {
-          "id": "jail-5s",
-          "label": "JAIL 5S",
-          "detail": "Locked in a cage where you stand for 5 seconds. SAVE gets you out",
-          "key": "",
-          "gift": ""
-        },
-        {
-          "id": "jail-10s",
-          "label": "JAIL 10S",
-          "detail": "Locked in a cage where you stand for 10 seconds. SAVE gets you out",
-          "key": "",
-          "gift": ""
-        },
-        {
-          "id": "jail-20s",
-          "label": "JAIL 20S",
-          "detail": "Locked in a cage where you stand for 20 seconds. SAVE gets you out",
-          "key": "",
-          "gift": ""
-        },
-        {
-          "id": "jail-30s",
-          "label": "JAIL 30S",
-          "detail": "Locked in a cage where you stand for 30 seconds. SAVE gets you out",
-          "key": "",
-          "gift": ""
-        },
-        {
-          "id": "jail-45s",
-          "label": "JAIL 45S",
-          "detail": "Locked in a cage where you stand for 45 seconds. SAVE gets you out",
-          "key": "",
-          "gift": ""
-        },
-        {
-          "id": "jail-60s",
-          "label": "JAIL 60S",
-          "detail": "Locked in a cage where you stand for 60 seconds. SAVE gets you out",
-          "key": "",
-          "gift": ""
-        },
-        {
-          "id": "wind-10s",
-          "label": "WIND 10S",
-          "detail": "Strong wind pushes you around for 10 seconds",
-          "key": "",
-          "gift": ""
-        },
-        {
-          "id": "wrong-way-10s",
-          "label": "WRONG WAY 10S",
-          "detail": "Your walking keys are swapped for 10 seconds",
-          "key": "",
-          "gift": ""
-        },
-        {
-          "id": "two-of-him-30s",
-          "label": "TWO OF HIM 30S",
-          "detail": "A second Mr. Hush walks on your other side",
-          "key": "",
-          "gift": ""
-        },
-        {
-          "id": "remove-10-levels",
-          "label": "REMOVE 10 LEVELS",
-          "detail": "Sends you back 10 levels, even below zero",
-          "key": "",
-          "gift": ""
-        },
-        {
-          "id": "add-10-levels",
-          "label": "ADD 10 LEVELS",
-          "detail": "Moves you ahead 10 levels",
-          "key": "",
-          "gift": ""
+          "gift": "Galaxy",
+          "group": "BIG MOMENTS",
+          "amount": {
+            "id": "he-grabs-you-{n}s",
+            "label": "HE GRABS YOU {n}S",
+            "unit": "Seconds",
+            "min": 1,
+            "max": 600,
+            "start": 60
+          }
         }
       ],
       "locked": true,
+      "list": 2,
       "version": "d4c46461"
     }
   ],
