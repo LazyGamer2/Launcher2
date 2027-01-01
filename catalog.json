@@ -294,7 +294,7 @@
           "label": "ADD 1 LEVEL",
           "detail": "Moves you ahead 1 level",
           "key": "",
-          "gift": "Friendship Necklace",
+          "gift": "Paper Crane",
           "group": "LEVELS"
         },
         {
@@ -302,7 +302,7 @@
           "label": "REMOVE 1 LEVEL",
           "detail": "Sends you back 1 level, even below zero",
           "key": "",
-          "gift": "Rosa",
+          "gift": "Cap",
           "group": "LEVELS"
         },
         {
@@ -310,7 +310,7 @@
           "label": "ADD 5 LEVELS",
           "detail": "Moves you ahead 5 levels",
           "key": "",
-          "gift": "Paper Crane",
+          "gift": "Corgi",
           "group": "LEVELS"
         },
         {
@@ -318,7 +318,7 @@
           "label": "REMOVE 5 LEVELS",
           "detail": "Sends you back 5 levels, even below zero",
           "key": "",
-          "gift": "Cap",
+          "gift": "Boxing Gloves",
           "group": "LEVELS"
         },
         {
@@ -358,7 +358,7 @@
           "label": "STEADY",
           "detail": "Nothing can knock you over",
           "key": "",
-          "gift": "GG",
+          "gift": "",
           "group": "HELP YOU",
           "amount": {
             "id": "steady-{n}s",
@@ -374,7 +374,7 @@
           "label": "SAVE",
           "detail": "Makes him let go, and opens the jail. Without either, nobody can remove levels for 60 seconds",
           "key": "",
-          "gift": "Money Gun",
+          "gift": "Watermelon Love",
           "group": "HELP YOU"
         },
         {
@@ -382,7 +382,7 @@
           "label": "SHOVE",
           "detail": "His long arm shoves you",
           "key": "",
-          "gift": "Rose",
+          "gift": "Gold Boxing Gloves",
           "group": "MESS WITH YOU"
         },
         {
@@ -390,7 +390,7 @@
           "label": "SHOVES ON / OFF",
           "detail": "Turns all shoves off. The next one turns them back on",
           "key": "",
-          "gift": "Hand Hearts",
+          "gift": "",
           "group": "MESS WITH YOU"
         },
         {
@@ -414,7 +414,7 @@
           "label": "CROWS",
           "detail": "Crows fly around your face",
           "key": "",
-          "gift": "Sunglasses",
+          "gift": "",
           "group": "MESS WITH YOU",
           "amount": {
             "id": "crows-{n}s",
@@ -502,16 +502,19 @@
           "label": "FAKE JUMP SCARE",
           "detail": "His face, right now",
           "key": "",
-          "gift": "Corgi",
+          "gift": "",
           "group": "BIG MOMENTS"
         },
         {
-          "id": "he-grabs-you-reset",
-          "label": "HE GRABS YOU (reset) ",
+          "id": "he-grabs-you",
+          "label": "HE GRABS YOU (RESET)",
           "detail": "He holds you until the time runs out. If nobody sends SAVE, you go back to level 1",
           "key": "",
           "gift": "Galaxy",
           "group": "BIG MOMENTS",
+          "was": [
+            "he-grabs-you-reset"
+          ],
           "amount": {
             "id": "he-grabs-you-{n}s",
             "label": "HE GRABS YOU {n}S",
@@ -520,14 +523,22 @@
             "max": 600,
             "start": 60
           }
+        },
+        {
+          "id": "instant-reset",
+          "label": "INSTANT RESET",
+          "detail": "Sends you back to level 1 right away. No timer, and SAVE can't stop it",
+          "key": "",
+          "gift": "",
+          "group": "BIG MOMENTS"
         }
       ],
       "locked": true,
-      "list": 2,
-      "version": "d4c46461"
+      "list": 3,
+      "version": "165bd723"
     }
   ],
   "app": {
-    "version": 1798799635
+    "version": 1798800155
   }
 }
