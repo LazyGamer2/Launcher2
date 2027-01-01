@@ -217,10 +217,142 @@
         }
       ],
       "locked": true,
-      "version": "3fe83420"
+      "version": "19823682"
+    },
+    {
+      "id": "he-walks-with-you",
+      "title": "He Walks With You",
+      "about": "Cross 50 levels through the woods at night, tree to tree, while Mr. Hush walks right next to you. Gifts shove you, move your level, or let him grab you.",
+      "cover": "covers/cc0078e0d9d8496a.jpg",
+      "enabled": true,
+      "width": 1280,
+      "height": 720,
+      "actions": [
+        {
+          "id": "shove",
+          "label": "SHOVE",
+          "detail": "His long arm shoves you",
+          "key": "",
+          "gift": "Rose"
+        },
+        {
+          "id": "steady-10s",
+          "label": "STEADY 10S",
+          "detail": "Nothing can knock you over for 10 seconds",
+          "key": "",
+          "gift": "GG"
+        },
+        {
+          "id": "remove-1-level",
+          "label": "REMOVE 1 LEVEL",
+          "detail": "Sends you back 1 level, even below zero",
+          "key": "",
+          "gift": "Rosa"
+        },
+        {
+          "id": "add-1-level",
+          "label": "ADD 1 LEVEL",
+          "detail": "Moves you ahead 1 level",
+          "key": "",
+          "gift": "Friendship Necklace"
+        },
+        {
+          "id": "lantern-out-15s",
+          "label": "LANTERN OUT 15S",
+          "detail": "Your lantern goes out for 15 seconds",
+          "key": "",
+          "gift": "Doughnut"
+        },
+        {
+          "id": "remove-5-levels",
+          "label": "REMOVE 5 LEVELS",
+          "detail": "Sends you back 5 levels, even below zero",
+          "key": "",
+          "gift": "Cap"
+        },
+        {
+          "id": "add-5-levels",
+          "label": "ADD 5 LEVELS",
+          "detail": "Moves you ahead 5 levels",
+          "key": "",
+          "gift": "Paper Crane"
+        },
+        {
+          "id": "crows-10s",
+          "label": "CROWS 10S",
+          "detail": "Crows fly around your face for 10 seconds",
+          "key": "",
+          "gift": "Sunglasses"
+        },
+        {
+          "id": "fake-jump-scare",
+          "label": "FAKE JUMP SCARE",
+          "detail": "His face, right now",
+          "key": "",
+          "gift": "Corgi"
+        },
+        {
+          "id": "save",
+          "label": "SAVE",
+          "detail": "Breaks his cage. Without a cage, nobody can remove levels for 60 seconds",
+          "key": "",
+          "gift": "Money Gun"
+        },
+        {
+          "id": "spin-the-wheel",
+          "label": "SPIN THE WHEEL",
+          "detail": "Ten prizes, some good and some bad",
+          "key": "",
+          "gift": "Swan"
+        },
+        {
+          "id": "he-grabs-you",
+          "label": "HE GRABS YOU",
+          "detail": "Locked in his cage for 30 seconds while the levels drop",
+          "key": "",
+          "gift": "Galaxy"
+        },
+        {
+          "id": "wind-10s",
+          "label": "WIND 10S",
+          "detail": "Strong wind pushes you around for 10 seconds",
+          "key": "",
+          "gift": ""
+        },
+        {
+          "id": "wrong-way-10s",
+          "label": "WRONG WAY 10S",
+          "detail": "Your walking keys are swapped for 10 seconds",
+          "key": "",
+          "gift": ""
+        },
+        {
+          "id": "two-of-him-30s",
+          "label": "TWO OF HIM 30S",
+          "detail": "A second Mr. Hush walks on your other side",
+          "key": "",
+          "gift": ""
+        },
+        {
+          "id": "remove-10-levels",
+          "label": "REMOVE 10 LEVELS",
+          "detail": "Sends you back 10 levels, even below zero",
+          "key": "",
+          "gift": ""
+        },
+        {
+          "id": "add-10-levels",
+          "label": "ADD 10 LEVELS",
+          "detail": "Moves you ahead 10 levels",
+          "key": "",
+          "gift": ""
+        }
+      ],
+      "locked": true,
+      "version": "d8a1e877"
     }
   ],
   "app": {
-    "version": 1798719111
+    "version": 1798772707
   }
 }
