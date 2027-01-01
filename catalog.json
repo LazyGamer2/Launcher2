@@ -11,32 +11,6 @@
   ],
   "games": [
     {
-      "actions": [
-        {
-          "id": "flap",
-          "label": "Flap",
-          "detail": "Presses Space",
-          "key": "Space",
-          "gift": "Rose"
-        },
-        {
-          "id": "restart",
-          "label": "Restart",
-          "detail": "Presses R",
-          "key": "R",
-          "gift": "Cap"
-        }
-      ],
-      "id": "moth-hop",
-      "title": "Moth Hop",
-      "about": "Flap between the lamp posts. Gifts press the jump key for you.",
-      "version": "8eb48a08",
-      "enabled": true,
-      "width": 900,
-      "height": 600,
-      "cover": "covers/moth-hop.jpg"
-    },
-    {
       "id": "pull-the-thread",
       "title": "Pull the Thread",
       "about": "The whole world is knitted from one piece of yarn. Pull it apart, stand on your ball and roll over cities. Gifts pull the yarn for you or knit it back.",
@@ -242,7 +216,7 @@
           "gift": ""
         }
       ],
-      "locked": false,
+      "locked": true,
       "version": "19823682"
     },
     {
@@ -416,6 +390,7 @@
           "gift": ""
         }
       ],
+      "locked": true,
       "version": "6008dd4c"
     }
   ],
