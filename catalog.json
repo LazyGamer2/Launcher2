@@ -565,7 +565,7 @@
         {
           "id": "god-kit",
           "label": "GOD KIT",
-          "detail": "Full netherite, sword, tools, bow, shield, totem, elytra, food and golden apples",
+          "detail": "A golden chest crashes down. Armor, weapons, totem, elytra and food fly out and onto you",
           "key": "",
           "gift": "Gold Medal",
           "group": "HELP YOU"
@@ -573,7 +573,7 @@
         {
           "id": "golem-army",
           "label": "GOLEM ARMY",
-          "detail": "5 iron golems fight for you for 2 minutes",
+          "detail": "5 iron golems drop out of the sky and fight for you for 2 minutes",
           "key": "",
           "gift": "Sunglasses",
           "group": "HELP YOU"
@@ -581,7 +581,7 @@
         {
           "id": "save",
           "label": "SAVE",
-          "detail": "Stops DELETE WORLD. With no delete running, you can't die for 30 seconds",
+          "detail": "Stops DELETE WORLD, opens the jail and brings you back from the moon. You also can't die for 30 seconds, except on the m",
           "key": "",
           "gift": "Money Gun",
           "group": "HELP YOU"
@@ -669,7 +669,7 @@
         {
           "id": "anvil-rain",
           "label": "ANVIL RAIN",
-          "detail": "Anvils fall all around you",
+          "detail": "Anvils fall on you and hurt, even with good armor. Keep moving",
           "key": "",
           "gift": "Doughnut",
           "group": "MESS WITH YOU",
@@ -680,6 +680,22 @@
             "min": 1,
             "max": 600,
             "start": 10
+          }
+        },
+        {
+          "id": "jail",
+          "label": "JAIL",
+          "detail": "A cage drops on you. You can't break out, and dying doesn't help. SAVE gets you out",
+          "key": "",
+          "gift": "",
+          "group": "MESS WITH YOU",
+          "amount": {
+            "id": "jail-{n}s",
+            "label": "JAIL {n}S",
+            "unit": "Seconds",
+            "min": 1,
+            "max": 600,
+            "start": 15
           }
         },
         {
@@ -709,7 +725,7 @@
         {
           "id": "clear-inventory",
           "label": "CLEAR INVENTORY",
-          "detail": "Everything is gone, armor too",
+          "detail": "All your items fly out and burn up, armor too",
           "key": "",
           "gift": "Naughty Chicken",
           "group": "MESS WITH YOU"
@@ -877,7 +893,7 @@
         {
           "id": "evoker",
           "label": "EVOKER",
-          "detail": "Chat can't spawn these",
+          "detail": "Summoned with lightning. Chat can't spawn these",
           "key": "",
           "gift": "",
           "group": "SPAWN MOBS",
@@ -893,7 +909,7 @@
         {
           "id": "ravager",
           "label": "RAVAGER",
-          "detail": "Chat can't spawn these",
+          "detail": "Summoned with lightning. Chat can't spawn these",
           "key": "",
           "gift": "",
           "group": "SPAWN MOBS",
@@ -909,7 +925,7 @@
         {
           "id": "warden",
           "label": "WARDEN",
-          "detail": "Comes straight for you. Leaves after 2 minutes",
+          "detail": "Climbs out of the ground and comes for you. Leaves after 2 minutes",
           "key": "",
           "gift": "",
           "group": "SPAWN MOBS"
@@ -925,7 +941,7 @@
         {
           "id": "frost-giant",
           "label": "FROST GIANT",
-          "detail": "A huge ice monster in a snowstorm",
+          "detail": "Ice spikes shoot up, then a huge ice monster breaks out in a snowstorm",
           "key": "",
           "gift": "",
           "group": "SPAWN MOBS"
@@ -949,7 +965,7 @@
         {
           "id": "delete-world",
           "label": "DELETE WORLD (RESET)",
-          "detail": "When time runs out you lose everything and start in new land. Only SAVE stops it",
+          "detail": "When time runs out the game breaks and you're kicked out. That world is gone for good. Only SAVE stops it",
           "key": "",
           "gift": "Galaxy",
           "group": "BIG MOMENTS",
@@ -965,7 +981,7 @@
         {
           "id": "dragon-attack",
           "label": "DRAGON ATTACK",
-          "detail": "The sky goes dark, a dragon flies over you, then it lands and attacks",
+          "detail": "A real dragon flies over you, circles, burns the ground, then lands and fights",
           "key": "",
           "gift": "Meteor Shower",
           "group": "BIG MOMENTS"
@@ -973,7 +989,7 @@
         {
           "id": "boss-fight",
           "label": "BOSS FIGHT",
-          "detail": "The ground cracks open and a giant boss climbs out",
+          "detail": "The ground swells and bursts, and a giant boss is thrown out with the rocks",
           "key": "",
           "gift": "Flying Jets",
           "group": "BIG MOMENTS"
@@ -989,7 +1005,7 @@
         {
           "id": "nuke",
           "label": "NUKE",
-          "detail": "A bomb falls out of the sky. Run!",
+          "detail": "A plane drops a nuke right on top of you, then you see the cloud from far away. Whether it kills you is in Settings",
           "key": "",
           "gift": "",
           "group": "BIG MOMENTS"
@@ -997,7 +1013,7 @@
         {
           "id": "ufo",
           "label": "UFO ABDUCTION",
-          "detail": "A UFO beams you up and drops you somewhere else",
+          "detail": "A UFO beams you up and leaves you on the moon with no air. You slowly suffocate and die",
           "key": "",
           "gift": "",
           "group": "BIG MOMENTS"
@@ -1011,15 +1027,23 @@
           "group": "BIG MOMENTS"
         },
         {
+          "id": "delete-chunk",
+          "label": "DELETE CHUNK",
+          "detail": "The ground rips open under you, all the way down. You fall into the void",
+          "key": "",
+          "gift": "",
+          "group": "BIG MOMENTS"
+        },
+        {
           "id": "delete-world-now",
           "label": "INSTANT WORLD DELETE",
-          "detail": "No timer, and SAVE can't stop it",
+          "detail": "No timer, and SAVE can't stop it. Kicked out, world gone",
           "key": "",
           "gift": "",
           "group": "BIG MOMENTS"
         }
       ],
-      "list": 1,
+      "list": 3,
       "version": "c8152399"
     }
   ],
