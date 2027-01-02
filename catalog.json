@@ -536,9 +536,494 @@
       "locked": true,
       "list": 5,
       "version": "720920f0"
+    },
+    {
+      "id": "chat-mods-my-minecraft",
+      "title": "Minecraft Mob Spawn",
+      "about": "Beat the Ender Dragon while chat throws mods at you. Type a mob in chat to spawn it. Gifts bring dragons, a T-rex, bosses, nukes and more. Needs Minecraft: Java Edition.",
+      "cover": "covers/3e76d1f18b2d2b78.jpg",
+      "enabled": true,
+      "width": 500,
+      "height": 520,
+      "actions": [
+        {
+          "id": "golden-apple",
+          "label": "GOLDEN APPLE",
+          "detail": "Golden apples go into your inventory",
+          "key": "",
+          "gift": "GG",
+          "group": "HELP YOU",
+          "amount": {
+            "id": "golden-apple-{n}",
+            "label": "GOLDEN APPLE {n}",
+            "unit": "Apples",
+            "min": 1,
+            "max": 64,
+            "start": 1
+          }
+        },
+        {
+          "id": "god-kit",
+          "label": "GOD KIT",
+          "detail": "Full netherite, sword, tools, bow, shield, totem, elytra, food and golden apples",
+          "key": "",
+          "gift": "Gold Medal",
+          "group": "HELP YOU"
+        },
+        {
+          "id": "golem-army",
+          "label": "GOLEM ARMY",
+          "detail": "5 iron golems fight for you for 2 minutes",
+          "key": "",
+          "gift": "Sunglasses",
+          "group": "HELP YOU"
+        },
+        {
+          "id": "save",
+          "label": "SAVE",
+          "detail": "Stops DELETE WORLD. With no delete running, you can't die for 30 seconds",
+          "key": "",
+          "gift": "Money Gun",
+          "group": "HELP YOU"
+        },
+        {
+          "id": "add-hearts",
+          "label": "ADD HEARTS",
+          "detail": "More hearts, up to 40",
+          "key": "",
+          "gift": "",
+          "group": "HELP YOU",
+          "amount": {
+            "id": "add-{n}-hearts",
+            "label": "ADD {n} HEARTS",
+            "unit": "Hearts",
+            "min": 1,
+            "max": 30,
+            "start": 1
+          }
+        },
+        {
+          "id": "full-heal",
+          "label": "FULL HEAL",
+          "detail": "Fills your health and food",
+          "key": "",
+          "gift": "",
+          "group": "HELP YOU"
+        },
+        {
+          "id": "giant-me",
+          "label": "GIANT ME",
+          "detail": "You are 4 times bigger and crush what you walk on",
+          "key": "",
+          "gift": "",
+          "group": "HELP YOU",
+          "amount": {
+            "id": "giant-me-{n}s",
+            "label": "GIANT ME {n}S",
+            "unit": "Seconds",
+            "min": 1,
+            "max": 600,
+            "start": 30
+          }
+        },
+        {
+          "id": "double-jump",
+          "label": "DOUBLE JUMP",
+          "detail": "Jump again in the air. Falling does not hurt",
+          "key": "",
+          "gift": "",
+          "group": "HELP YOU",
+          "amount": {
+            "id": "double-jump-{n}s",
+            "label": "DOUBLE JUMP {n}S",
+            "unit": "Seconds",
+            "min": 1,
+            "max": 600,
+            "start": 60
+          }
+        },
+        {
+          "id": "super-speed",
+          "label": "SUPER SPEED",
+          "detail": "You run very fast",
+          "key": "",
+          "gift": "",
+          "group": "HELP YOU",
+          "amount": {
+            "id": "super-speed-{n}s",
+            "label": "SUPER SPEED {n}S",
+            "unit": "Seconds",
+            "min": 1,
+            "max": 600,
+            "start": 30
+          }
+        },
+        {
+          "id": "clear-effects",
+          "label": "CLEAR ALL EFFECTS",
+          "detail": "Ends every running event and removes gift and chat mobs. Does not stop DELETE WORLD",
+          "key": "",
+          "gift": "",
+          "group": "HELP YOU"
+        },
+        {
+          "id": "anvil-rain",
+          "label": "ANVIL RAIN",
+          "detail": "Anvils fall all around you",
+          "key": "",
+          "gift": "Doughnut",
+          "group": "MESS WITH YOU",
+          "amount": {
+            "id": "anvil-rain-{n}s",
+            "label": "ANVIL RAIN {n}S",
+            "unit": "Seconds",
+            "min": 1,
+            "max": 600,
+            "start": 10
+          }
+        },
+        {
+          "id": "tiny-me",
+          "label": "TINY ME",
+          "detail": "You are as small as an ant",
+          "key": "",
+          "gift": "Paper Crane",
+          "group": "MESS WITH YOU",
+          "amount": {
+            "id": "tiny-me-{n}s",
+            "label": "TINY ME {n}S",
+            "unit": "Seconds",
+            "min": 1,
+            "max": 600,
+            "start": 30
+          }
+        },
+        {
+          "id": "slap",
+          "label": "SLAP",
+          "detail": "A giant hand slaps you across the map",
+          "key": "",
+          "gift": "Cap",
+          "group": "MESS WITH YOU"
+        },
+        {
+          "id": "clear-inventory",
+          "label": "CLEAR INVENTORY",
+          "detail": "Everything is gone, armor too",
+          "key": "",
+          "gift": "Naughty Chicken",
+          "group": "MESS WITH YOU"
+        },
+        {
+          "id": "remove-hearts",
+          "label": "REMOVE HEARTS",
+          "detail": "Fewer hearts, down to 1",
+          "key": "",
+          "gift": "",
+          "group": "MESS WITH YOU",
+          "amount": {
+            "id": "remove-{n}-hearts",
+            "label": "REMOVE {n} HEARTS",
+            "unit": "Hearts",
+            "min": 1,
+            "max": 30,
+            "start": 1
+          }
+        },
+        {
+          "id": "drop-items",
+          "label": "DROP EVERYTHING",
+          "detail": "All your items fly out on the ground",
+          "key": "",
+          "gift": "",
+          "group": "MESS WITH YOU"
+        },
+        {
+          "id": "moon-gravity",
+          "label": "MOON GRAVITY",
+          "detail": "You float and jump very high",
+          "key": "",
+          "gift": "",
+          "group": "MESS WITH YOU",
+          "amount": {
+            "id": "moon-gravity-{n}s",
+            "label": "MOON GRAVITY {n}S",
+            "unit": "Seconds",
+            "min": 1,
+            "max": 600,
+            "start": 30
+          }
+        },
+        {
+          "id": "tnt-rain",
+          "label": "TNT RAIN",
+          "detail": "Lit TNT falls around you",
+          "key": "",
+          "gift": "",
+          "group": "MESS WITH YOU",
+          "amount": {
+            "id": "tnt-rain-{n}s",
+            "label": "TNT RAIN {n}S",
+            "unit": "Seconds",
+            "min": 1,
+            "max": 600,
+            "start": 10
+          }
+        },
+        {
+          "id": "lava-footsteps",
+          "label": "LAVA FOOTSTEPS",
+          "detail": "You leave lava behind you. It goes away by itself",
+          "key": "",
+          "gift": "",
+          "group": "MESS WITH YOU",
+          "amount": {
+            "id": "lava-footsteps-{n}s",
+            "label": "LAVA FOOTSTEPS {n}S",
+            "unit": "Seconds",
+            "min": 1,
+            "max": 600,
+            "start": 30
+          }
+        },
+        {
+          "id": "lights-out",
+          "label": "LIGHTS OUT",
+          "detail": "Almost completely dark",
+          "key": "",
+          "gift": "",
+          "group": "MESS WITH YOU",
+          "amount": {
+            "id": "lights-out-{n}s",
+            "label": "LIGHTS OUT {n}S",
+            "unit": "Seconds",
+            "min": 1,
+            "max": 600,
+            "start": 20
+          }
+        },
+        {
+          "id": "giant-mobs",
+          "label": "GIANT MOBS",
+          "detail": "Every mob near you is 3 times bigger",
+          "key": "",
+          "gift": "",
+          "group": "MESS WITH YOU",
+          "amount": {
+            "id": "giant-mobs-{n}s",
+            "label": "GIANT MOBS {n}S",
+            "unit": "Seconds",
+            "min": 1,
+            "max": 600,
+            "start": 60
+          }
+        },
+        {
+          "id": "angry-chicken",
+          "label": "ANGRY CHICKEN",
+          "detail": "A chicken hunts you",
+          "key": "",
+          "gift": "Rose",
+          "group": "SPAWN MOBS",
+          "amount": {
+            "id": "angry-chicken-{n}",
+            "label": "ANGRY CHICKEN {n}",
+            "unit": "Chickens",
+            "min": 1,
+            "max": 40,
+            "start": 1
+          }
+        },
+        {
+          "id": "exploding-chickens",
+          "label": "EXPLODING CHICKENS",
+          "detail": "Chickens run at you and blow up",
+          "key": "",
+          "gift": "",
+          "group": "SPAWN MOBS",
+          "amount": {
+            "id": "exploding-chickens-{n}",
+            "label": "EXPLODING CHICKENS {n}",
+            "unit": "Chickens",
+            "min": 1,
+            "max": 40,
+            "start": 5
+          }
+        },
+        {
+          "id": "mutant-attack",
+          "label": "MUTANT ATTACK",
+          "detail": "A random giant mutant comes for you",
+          "key": "",
+          "gift": "Boxing Gloves",
+          "group": "SPAWN MOBS"
+        },
+        {
+          "id": "animal-army",
+          "label": "ANIMAL ARMY",
+          "detail": "Random wild animals attack you",
+          "key": "",
+          "gift": "",
+          "group": "SPAWN MOBS",
+          "amount": {
+            "id": "animal-army-{n}",
+            "label": "ANIMAL ARMY {n}",
+            "unit": "Animals",
+            "min": 1,
+            "max": 30,
+            "start": 8
+          }
+        },
+        {
+          "id": "evoker",
+          "label": "EVOKER",
+          "detail": "Chat can't spawn these",
+          "key": "",
+          "gift": "",
+          "group": "SPAWN MOBS",
+          "amount": {
+            "id": "evoker-{n}",
+            "label": "EVOKER {n}",
+            "unit": "Evokers",
+            "min": 1,
+            "max": 15,
+            "start": 1
+          }
+        },
+        {
+          "id": "ravager",
+          "label": "RAVAGER",
+          "detail": "Chat can't spawn these",
+          "key": "",
+          "gift": "",
+          "group": "SPAWN MOBS",
+          "amount": {
+            "id": "ravager-{n}",
+            "label": "RAVAGER {n}",
+            "unit": "Ravagers",
+            "min": 1,
+            "max": 15,
+            "start": 1
+          }
+        },
+        {
+          "id": "warden",
+          "label": "WARDEN",
+          "detail": "Comes straight for you. Leaves after 2 minutes",
+          "key": "",
+          "gift": "",
+          "group": "SPAWN MOBS"
+        },
+        {
+          "id": "wither",
+          "label": "WITHER",
+          "detail": "Charges up, then attacks. Leaves after 2 minutes",
+          "key": "",
+          "gift": "",
+          "group": "SPAWN MOBS"
+        },
+        {
+          "id": "frost-giant",
+          "label": "FROST GIANT",
+          "detail": "A huge ice monster in a snowstorm",
+          "key": "",
+          "gift": "",
+          "group": "SPAWN MOBS"
+        },
+        {
+          "id": "t-rex",
+          "label": "T-REX",
+          "detail": "The ground shakes, footsteps get closer, then it charges",
+          "key": "",
+          "gift": "Corgi",
+          "group": "BIG MOMENTS"
+        },
+        {
+          "id": "spin",
+          "label": "SPIN THE WHEEL",
+          "detail": "A random event, good or bad",
+          "key": "",
+          "gift": "Swan",
+          "group": "BIG MOMENTS"
+        },
+        {
+          "id": "delete-world",
+          "label": "DELETE WORLD (RESET)",
+          "detail": "When time runs out you lose everything and start in new land. Only SAVE stops it",
+          "key": "",
+          "gift": "Galaxy",
+          "group": "BIG MOMENTS",
+          "amount": {
+            "id": "delete-world-{n}s",
+            "label": "DELETE WORLD {n}S",
+            "unit": "Seconds",
+            "min": 1,
+            "max": 600,
+            "start": 60
+          }
+        },
+        {
+          "id": "dragon-attack",
+          "label": "DRAGON ATTACK",
+          "detail": "The sky goes dark, a dragon flies over you, then it lands and attacks",
+          "key": "",
+          "gift": "Meteor Shower",
+          "group": "BIG MOMENTS"
+        },
+        {
+          "id": "boss-fight",
+          "label": "BOSS FIGHT",
+          "detail": "The ground cracks open and a giant boss climbs out",
+          "key": "",
+          "gift": "Flying Jets",
+          "group": "BIG MOMENTS"
+        },
+        {
+          "id": "giant-chicken",
+          "label": "GIANT CHICKEN",
+          "detail": "A cute chicken lands. Then it grows as big as a house",
+          "key": "",
+          "gift": "",
+          "group": "BIG MOMENTS"
+        },
+        {
+          "id": "nuke",
+          "label": "NUKE",
+          "detail": "A bomb falls out of the sky. Run!",
+          "key": "",
+          "gift": "",
+          "group": "BIG MOMENTS"
+        },
+        {
+          "id": "ufo",
+          "label": "UFO ABDUCTION",
+          "detail": "A UFO beams you up and drops you somewhere else",
+          "key": "",
+          "gift": "",
+          "group": "BIG MOMENTS"
+        },
+        {
+          "id": "tsunami",
+          "label": "TSUNAMI",
+          "detail": "A giant wave washes you away",
+          "key": "",
+          "gift": "",
+          "group": "BIG MOMENTS"
+        },
+        {
+          "id": "delete-world-now",
+          "label": "INSTANT WORLD DELETE",
+          "detail": "No timer, and SAVE can't stop it",
+          "key": "",
+          "gift": "",
+          "group": "BIG MOMENTS"
+        }
+      ],
+      "list": 1,
+      "version": "92f109bf"
     }
   ],
   "app": {
-    "version": 1798857386
+    "version": 1798862640
   }
 }
