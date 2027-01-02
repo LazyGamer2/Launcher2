@@ -379,16 +379,16 @@
         },
         {
           "id": "shove",
-          "label": "SHOVE",
-          "detail": "His long arm shoves you",
+          "label": "PUNCH",
+          "detail": "His long arm punches you",
           "key": "",
           "gift": "Gold Boxing Gloves",
           "group": "MESS WITH YOU"
         },
         {
           "id": "shoves-on-off",
-          "label": "SHOVES ON / OFF",
-          "detail": "Turns all shoves off. The next one turns them back on",
+          "label": "PUNCHES ON / OFF",
+          "detail": "Turns all punches off. The next one turns them back on",
           "key": "",
           "gift": "",
           "group": "MESS WITH YOU"
@@ -534,8 +534,8 @@
         }
       ],
       "locked": true,
-      "list": 3,
-      "version": "c92b29d4"
+      "list": 4,
+      "version": "548ef03b"
     }
   ],
   "app": {
