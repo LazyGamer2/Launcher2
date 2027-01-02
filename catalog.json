@@ -459,14 +459,14 @@
         },
         {
           "id": "lantern-out",
-          "label": "LANTERN OUT",
-          "detail": "Your lantern goes out",
+          "label": "TORCH OUT",
+          "detail": "Your torch goes out",
           "key": "",
           "gift": "",
           "group": "MESS WITH YOU",
           "amount": {
             "id": "lantern-out-{n}s",
-            "label": "LANTERN OUT {n}S",
+            "label": "TORCH OUT {n}S",
             "unit": "Seconds",
             "min": 1,
             "max": 600,
@@ -534,8 +534,8 @@
         }
       ],
       "locked": true,
-      "list": 4,
-      "version": "548ef03b"
+      "list": 5,
+      "version": "720920f0"
     }
   ],
   "app": {
